@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 👋 Hi, I'm Youssef Gamal
@@ -35,10 +36,10 @@ I'm a Backend Developer focused on building backend applications using **C# and 
 
 ## 🛠️ Technical Skills
 
-### 💡 Programming Language
+### 💡 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs" width="50" height="50" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=cs,python,cpp,html,css" alt="Programming Languages" />
 </p>
 
 ### ⚙️ Backend Development
