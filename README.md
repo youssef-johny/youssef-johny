@@ -1,36 +1,66 @@
-<h2 align="center">👋 Hello! I'm Youssef.</h2>
+ <h1 align="center">Hi 👋, I'm Youssef Gamal</h1>
+<h3 align="center">Backend Developer | C# | ASP.NET Core</h3>
+
 <p align="center">
-  <a href="https://blog.athulcyriac.in">Blog</a> •
-  <a href="https://twitter.com/athulcajay">Twitter</a>
+  <img src="https://img.shields.io/badge/C%23-Backend%20Development-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 
+---
 
-- 🔭 I’m currently working at [KnowBe4](https://knowbe4.com) as an SRE
-- 💬 Ask me about **Go, Git and Python**
-- 📫 How to reach me: [@athulcajay](https://twitter.com/athulcajay) on Twitter
-- ⚡ Fun fact: Big Fan of the :zap: emoji
+<h2>👨‍💻 About Me</h2>
 
--------
+- I'm a Backend Developer focused on C# and ASP.NET Core.
+- Interested in building RESTful APIs and backend applications.
+- Strong foundation in Object-Oriented Programming (OOP).
+- Passionate about writing clean and maintainable code.
+- Always learning and improving my backend development skills.
 
-**📝 Latest Blog Posts**
+---
 
-<!-- BLOG-POST-LIST:START -->
-- [Glorious Burden](https://blog.athulcyriac.in/blog/hobbies/)
-- [Yearly Review - 2025](https://blog.athulcyriac.in/blog/2025/)
-- [Hacking with Knives and Spoons](https://blog.athulcyriac.in/blog/cooking/)
-- [Yearly Review 2024](https://blog.athulcyriac.in/blog/2024/)
-- [Python + Nix Flakes + Containers](https://blog.athulcyriac.in/blog/docker-nix-python/)
-<!-- BLOG-POST-LIST:END -->
+<h2>🚀 Technical Skills</h2>
 
--------
+<h3>Programming Language</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs" />
+</p>
 
-📊 **Weekly development breakdown**
-<!--START_SECTION:waka-->
+<h3>Backend Development</h3>
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square" />
+</p>
 
-```txt
-No activity tracked
-```
+<h3>Database</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlserver" />
+</p>
 
-<!--END_SECTION:waka-->
+<h3>Concepts & Tools</h3>
+<p>
+  <img src="https://img.shields.io/badge/OOP-Concepts-blue?style=flat-square" />
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio" />
+</p>
 
--------
+---
+
+<h2>📂 Featured Projects</h2>
+
+<p>
+  Here you can find my projects and practical implementations
+  using C#, OOP, ASP.NET Core, and SQL Server.
+</p>
+
+---
+
+<h2>📫 Connect With Me</h2>
+
+<p>
+  <a href="https://github.com/youssef-johny">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<h3 align="center">🚀 Always Learning, Always Building!</h3>
