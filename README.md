@@ -1,6 +1,10 @@
 &#x20;\<div align="center">
 
-\<img src="assets/yg-logo.svg" width="150" alt="YG Logo"/>
+\<svg width="150" height="110" viewBox="0 0 150 110" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)">
+&#x20; \<rect x="15" y="5" width="120" height="100" rx="24" fill="#171B2E"/>
+&#x20; \<path d="M48 32 L75 58 L75 82" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+&#x20; \<path d="M105 38 A27 27 0 1 0 105 72 L86 72" fill="none" stroke="#A78BFA" stroke-width="7" stroke-linecap="round"/>
+\</svg>
 
 # Youssef Gamal
 
@@ -10,9 +14,7 @@ Building reliable backend systems and clean APIs.
 
 \<br/>
 
-\<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>
 
 \<br/>\<br/>
 
@@ -26,34 +28,36 @@ Building reliable backend systems and clean APIs.
 
 I'm a Backend Developer focused on building backend applications using C# and ASP.NET Core.
 
-- 💻 Specialized in .NET Backend Development.
+- 💻 Focused on .NET Backend Development.
 - 🚀 Working with ASP.NET Core Web API.
 - 🗄️ Interested in database design and management.
 - 🧠 Strong foundation in Object-Oriented Programming.
-- 🔍 Focused on clean code and maintainable architecture.
+- 🔍 Interested in clean code and maintainable architecture.
 - 📚 Always learning and improving my development skills.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### Programming Language
 
-\<p> \<img src="[https://skillicons.dev/icons?i=cs](https://skillicons.dev/icons?i=cs)" width="50"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs](https://skillicons.dev/icons?i=cs)" width="48" alt="C#"/>
+\</p>
 
 ### Backend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=dotnet](https://skillicons.dev/icons?i=dotnet)" width="50"/> \<img src="[https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge)"/> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=dotnet](https://skillicons.dev/icons?i=dotnet)" width="48" alt=".NET"/>   \<img src="[https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge)"/> \</p>
 
 ### Database
 
-\<p> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg)" width="50"/> \</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg)" width="48" alt="SQL Server"/> \</p>
 
 **Microsoft SQL Server | SQL | Database Design**
 
 ### Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=visualstudio,git,github](https://skillicons.dev/icons?i=visualstudio,git,github)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=visualstudio,git,github](https://skillicons.dev/icons?i=visualstudio,git,github)" alt="Development Tools"/> \</p>
 
 ---
 
