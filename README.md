@@ -1,23 +1,20 @@
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/YG-YOUSSEF%20GAMAL-171B2E?style=for-the-badge&labelColor=8B5CF6" />
+# 👋 Hi, I'm Youssef Gamal
 
-# Youssef Gamal
+### 💻 Backend Developer | C# | ASP.NET Core
 
-### Backend Developer | C# | ASP.NET Core
-
-Building reliable backend systems and clean APIs.
+Building efficient, scalable, and maintainable backend applications.
 
 <br/>
 
 <img src="https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=youssef-johny&label=Profile%20Views&color=8B5CF6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=youssef-johny&label=Profile%20Views&color=512BD4&style=flat" />
 
 </div>
 
@@ -25,46 +22,55 @@ Building reliable backend systems and clean APIs.
 
 ## 👨‍💻 About Me
 
-I'm a Backend Developer focused on building backend applications using C# and ASP.NET Core.
+I'm a Backend Developer focused on building backend applications using **C# and ASP.NET Core**.
 
-- 💻 Focused on .NET Backend Development.
-- 🚀 Working with ASP.NET Core Web API.
+- 💻 Focused on **.NET Backend Development**.
+- 🚀 Working with **ASP.NET Core Web API**.
 - 🗄️ Interested in database design and management.
-- 🧠 Strong foundation in Object-Oriented Programming (OOP).
-- 🔍 Interested in clean code and maintainable architecture.
-- 📚 Always learning and improving my development skills.
+- 🧠 Strong foundation in **Object-Oriented Programming (OOP)**.
+- 🔍 Interested in writing clean, maintainable, and efficient code.
+- 📚 Always learning new technologies and improving my skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Language
+### 💡 Programming Language
 
-<p>
-<img src="https://skillicons.dev/icons?i=cs" width="48" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs" width="50" height="50" alt="C#" />
 </p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet" width="48" />
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square" />
-<img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet" width="50" height="50" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="Web API" />
+  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge" height="28" alt="LINQ" />
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge" height="28" alt="Entity Framework Core" />
 </p>
 
-### Database
+### 🗄️ Database
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" />
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="50" height="50" alt="SQL Server" />
 </p>
 
 **Microsoft SQL Server | SQL | Database Design**
 
-### Tools
+### 🧩 Concepts
 
-<p>
-<img src="https://skillicons.dev/icons?i=visualstudio,git,github" />
+<p align="left">
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/RESTful%20API-Backend-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Relational%20Databases-SQL-orange?style=flat-square" />
+</p>
+
+### 🔧 Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=visualstudio,git,github" />
 </p>
 
 ---
@@ -73,9 +79,9 @@ I'm a Backend Developer focused on building backend applications using C# and AS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=youssef-johny&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=youssef-johny&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-johny&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-johny&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
@@ -87,25 +93,34 @@ I'm a Backend Developer focused on building backend applications using C# and AS
 
 ## 🚀 Featured Projects
 
-- **C# & OOP Projects** – Object-Oriented Programming implementations.
-- **ASP.NET Core Web API** – Backend applications and RESTful APIs.
-- **SQL Server Projects** – Database design and data management.
+Here are some of the projects I'm working on and developing:
+
+- **C# & OOP Projects** – Applying Object-Oriented Programming concepts.
+- **ASP.NET Core Web API** – Building backend applications and RESTful APIs.
+- **SQL Server Projects** – Working with databases and data management.
 
 ---
 
 ## 🎯 Current Focus
 
-- Improving ASP.NET Core Web API development.
+- Improving my ASP.NET Core skills.
+- Building real-world RESTful APIs.
 - Deepening my knowledge of Entity Framework Core.
-- Building real-world backend projects.
-- Improving SQL and database design skills.
+- Improving database design and SQL skills.
+- Writing clean and maintainable backend code.
 
 ---
 
+## 🤝 Connect With Me
+
 <div align="center">
 
-### Always Learning. Always Building.
+<a href="https://github.com/youssef-johny">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**Youssef Gamal | Backend Developer**
+<br/><br/>
+
+### 💜 Always Learning. Always Building. Always Improving.
 
 </div>
