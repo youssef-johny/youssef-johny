@@ -34,44 +34,53 @@ I'm a Backend Developer focused on building backend applications using **C# and 
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Tech Stack
 
-### 💡 Programming Languages
+### 💻 Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,python,cpp,html,css" alt="Programming Languages" />
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### 🌐 Web
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
 ### ⚙️ Backend Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet" width="50" height="50" alt=".NET" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="28" alt="Web API" />
-  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge" height="28" alt="LINQ" />
-  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge" height="28" alt="Entity Framework Core" />
+<p>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge" />
 </p>
 
 ### 🗄️ Database
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="50" height="50" alt="SQL Server" />
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
-
-**Microsoft SQL Server | SQL | Database Design**
 
 ### 🧩 Concepts
 
-<p align="left">
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/RESTful%20API-Backend-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/Relational%20Databases-SQL-orange?style=flat-square" />
+<p>
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RESTful%20API-Backend-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Relational%20Databases-SQL-orange?style=for-the-badge" />
 </p>
 
-### 🔧 Tools
+### 🔧 Frameworks & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=visualstudio,git,github" />
+<p>
+  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
