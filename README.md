@@ -120,6 +120,10 @@ Here are some of the projects I'm working on and developing:
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://www.linkedin.com/in/youssef-gamal-590793322/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 <br/><br/>
 
 ### 💜 Always Learning. Always Building. Always Improving.
